@@ -475,3 +475,10 @@ knowledge_graph.json ─┘            ├─► problems_data.js PROBLEMS_DATA
 - 图谱：新增上述 6 个知识点节点（opt 三篇 parent `basic-tricks-overview`；线段树两篇 parent `hub-ds-segtree`；左偏树 `related` 与 `ds-heap` 双向）；`basic-tricks-overview` / `hub-ds-segtree` 索引补行。
 - 规模：知识点 **299** 篇 · 题目 **206** 道（**198** 个题目组）· **275** 个代码文件；门禁 error 0 / warning 3；`catalog.json` 497 条。
 - 说明：本机当前没有可用 `g++`，样例未编译实跑；`node tools/lint.js` 正文代码同步检查真漂移 0。
+
+## 备注（2026-12-15 · 1104 后新增内容后台上传）
+
+- 因用户明确「此次为后台上传」，补充后台上传 SQL：[`supabase/uploads/2026-12-15-1104-new-content.sql`](supabase/uploads/2026-12-15-1104-new-content.sql)（**待用户在 SQL Editor 执行**）：
+  - 12 条 base 专栏 `col-<id>`（6 知识点 + 6 题目），`author_name=world-needs-sunday`；
+  - 正文与静态 Markdown 逐字一致；知识点 `parent_key` 分别挂 `col-basic-tricks-overview` / `col-hub-ds-segtree`，`col-ds-heap-leftist` 与题目无 parent；
+  - 可重复执行：key 不存在走 insert，已存在则读取 `updated_at` 走 update + `expected_updated_at`。

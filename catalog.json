@@ -1726,6 +1726,20 @@
     ]
   },
   {
+    "id": "ds-heap-leftist",
+    "title": "左偏树（可并堆）",
+    "category": "数据结构",
+    "kind": "knowledge",
+    "difficulty": "",
+    "tags": [
+      "左偏树",
+      "可并堆",
+      "堆",
+      "并查集",
+      "P3377"
+    ]
+  },
+  {
     "id": "ds-hld-segtree",
     "title": "树链剖分线段树（路径与子树操作）",
     "category": "数据结构",
@@ -2026,6 +2040,20 @@
     ]
   },
   {
+    "id": "ds-scanline-area",
+    "title": "扫描线求矩形面积并",
+    "category": "数据结构",
+    "kind": "knowledge",
+    "difficulty": "",
+    "tags": [
+      "扫描线",
+      "线段树",
+      "离散化",
+      "矩形面积并",
+      "覆盖计数"
+    ]
+  },
+  {
     "id": "ds-scapegoat-tree",
     "title": "替罪羊树",
     "category": "数据结构",
@@ -2068,6 +2096,20 @@
       "区间乘法",
       "多标记",
       "区间最值"
+    ]
+  },
+  {
+    "id": "ds-segtree-cover-count",
+    "title": "区间覆盖计数线段树（扫描线一维核心）",
+    "category": "数据结构",
+    "kind": "knowledge",
+    "difficulty": "",
+    "tags": [
+      "线段树",
+      "扫描线",
+      "区间覆盖",
+      "覆盖计数",
+      "不下传标记"
     ]
   },
   {
@@ -4019,6 +4061,48 @@
     ]
   },
   {
+    "id": "opt-bitmask-connectivity",
+    "title": "位掩码连通性判定",
+    "category": "基础算法",
+    "kind": "knowledge",
+    "difficulty": "",
+    "tags": [
+      "位运算",
+      "状压",
+      "连通性",
+      "BFS",
+      "子集"
+    ]
+  },
+  {
+    "id": "opt-subset-enumeration",
+    "title": "位运算枚举子集",
+    "category": "基础算法",
+    "kind": "knowledge",
+    "difficulty": "",
+    "tags": [
+      "位运算",
+      "子集枚举",
+      "状压",
+      "二进制",
+      "遍历"
+    ]
+  },
+  {
+    "id": "opt-timestamp",
+    "title": "时间戳优化",
+    "category": "基础算法",
+    "kind": "knowledge",
+    "difficulty": "",
+    "tags": [
+      "时间戳",
+      "常数优化",
+      "memset",
+      "标记数组",
+      "搜索"
+    ]
+  },
+  {
     "id": "str-ac-automaton",
     "title": "AC 自动机",
     "category": "字符串",
@@ -4644,6 +4728,20 @@
     ]
   },
   {
+    "id": "prob-cf-2285d",
+    "title": "Reverse Partition",
+    "category": "数学",
+    "kind": "problem",
+    "difficulty": "暂未评定",
+    "tags": [
+      "前缀和",
+      "组合数",
+      "数学推导",
+      "区间计数",
+      "模运算"
+    ]
+  },
+  {
     "id": "prob-cf-626f",
     "title": "Group Projects",
     "category": "数学",
@@ -4897,6 +4995,19 @@
     "difficulty": "暂未评定",
     "tags": [
       "题解"
+    ]
+  },
+  {
+    "id": "prob-luogu-p10949",
+    "title": "四叶草魔杖",
+    "category": "动态规划",
+    "kind": "problem",
+    "difficulty": "普及+/提高−",
+    "tags": [
+      "状压DP",
+      "子集枚举",
+      "最小生成树",
+      "分组"
     ]
   },
   {
@@ -5228,6 +5339,32 @@
     ]
   },
   {
+    "id": "prob-luogu-p1777",
+    "title": "帮助",
+    "category": "动态规划",
+    "kind": "problem",
+    "difficulty": "提高+/省选−",
+    "tags": [
+      "状压DP",
+      "滚动数组",
+      "集合状态",
+      "线性DP"
+    ]
+  },
+  {
+    "id": "prob-luogu-p17854",
+    "title": "凌云沐雨",
+    "category": "基础算法",
+    "kind": "problem",
+    "difficulty": "普及+/提高−",
+    "tags": [
+      "交互题",
+      "置换环",
+      "插入排序",
+      "构造"
+    ]
+  },
+  {
     "id": "prob-luogu-p1880",
     "title": "P1880 [NOI1995] 石子合并",
     "category": "动态规划",
@@ -5403,6 +5540,20 @@
       "矩阵乘法",
       "图论计数",
       "动态规划"
+    ]
+  },
+  {
+    "id": "prob-luogu-p3939",
+    "title": "P3939 数颜色",
+    "category": "数据结构",
+    "kind": "problem",
+    "difficulty": "普及+/提高−",
+    "tags": [
+      "二分查找",
+      "值位置映射",
+      "区间计数",
+      "相邻交换",
+      "有序数组"
     ]
   },
   {
@@ -5663,6 +5814,21 @@
       "李超线段树",
       "斜率优化",
       "前缀和"
+    ]
+  },
+  {
+    "id": "prob-luogu-p5835",
+    "title": "P5835 [USACO19DEC] Meetings S",
+    "category": "基础算法",
+    "kind": "problem",
+    "difficulty": "提高",
+    "tags": [
+      "双指针",
+      "排序",
+      "思维题",
+      "蚂蚁模型",
+      "USACO",
+      "滑动窗口"
     ]
   },
   {

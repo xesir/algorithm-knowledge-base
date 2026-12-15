@@ -462,3 +462,16 @@ knowledge_graph.json ─┘            ├─► problems_data.js PROBLEMS_DATA
 - 后台上传 SQL：[`supabase/uploads/2026-11-26-lker-connectivity.sql`](supabase/uploads/2026-11-26-lker-connectivity.sql)（**待用户在 SQL Editor 执行**）：4 条 `col-*-lker`，`parent_key` 统一 `col-graph-scc-overview`，正文与静态 Markdown 逐字一致；可重复执行（存在则 update + `expected_updated_at`）。
 - 技术说明：PPT 第 22~23 页的 `low[v] == dfn[u]` 写法依赖“枚举到父节点时仍用 dfn 更新 low”（不跳父边）；此时 `==` 与 `>=` 等价，也可省根特判。若改成常见的“跳父节点”写法，必须用 `>=`；正文按“不跳父节点 + `>=`”讲解，并在陷阱一节说明两种写法的绑定关系。
 - 规模：知识点 **293** 篇 · 题目 **200** 道（**192** 个题目组）· **263** 个代码文件；门禁 error 0 / warning 3；`catalog.json` 485 条。
+
+## 备注（2026-12-15 · 1104 后新增内容入库 + lker 后台上传核对）
+
+- **lker 后台上传核对**：`col-graph-tarjan-scc--lker` / `col-graph-scc-dag-dp--lker` / `col-graph-e-dcc-condensation--lker` / `col-graph-v-dcc--lker` 4 条均已在 `published_columns`；`author_name=lker`、`parent_key=col-graph-scc-overview`、`locked=true`，正文与 tags 与静态 Markdown 逐字一致。
+- 来源 `临时文件/1104后新增内容`，以 **world-needs-sunday** 身份普通入库（静态 Markdown + `.cpp`，未写数据库），新增 6 个知识点 + 6 道题：
+  - 知识点：`opt-bitmask-connectivity`、`opt-subset-enumeration`、`opt-timestamp`、`ds-segtree-cover-count`、`ds-heap-leftist`、`ds-scanline-area`；代码分别落在 `基础算法/优化技巧/...`、`数据结构/普通线段树/...`、`数据结构/堆/左偏树/...`。
+  - 题目：`prob-luogu-p3939`、`prob-luogu-p5835`、`prob-cf-2285d`、`prob-luogu-p17854`、`prob-luogu-p10949`、`prob-luogu-p1777`；代码落在 `题目专辑/<分类>/<题名>/代码.cpp`。
+- 元数据修正：
+  - `优化技巧` 不是大类，3 篇 opt 归入 `基础算法 / 优化技巧`，并登记子子分类 `位运算技巧`、`常数优化`；
+  - 题目难度按洛谷页面改为九档：P3939 / P17854 / P10949 为 `普及+/提高−`，P5835 为 `提高`，P1777 为 `提高+/省选−`；CF 题按 CF2285D（Round 1135，rating 1800）改为 `prob-cf-2285d`、`problemId: CF2285D`、`difficulty: 暂未评定`、`cfRating: 1800`。
+- 图谱：新增上述 6 个知识点节点（opt 三篇 parent `basic-tricks-overview`；线段树两篇 parent `hub-ds-segtree`；左偏树 `related` 与 `ds-heap` 双向）；`basic-tricks-overview` / `hub-ds-segtree` 索引补行。
+- 规模：知识点 **299** 篇 · 题目 **206** 道（**198** 个题目组）· **275** 个代码文件；门禁 error 0 / warning 3；`catalog.json` 497 条。
+- 说明：本机当前没有可用 `g++`，样例未编译实跑；`node tools/lint.js` 正文代码同步检查真漂移 0。

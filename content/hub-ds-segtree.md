@@ -22,6 +22,7 @@ verified: 2026-10-29
 - **建树方式**：动态开点（`ds-segtree-dynamic`）、离散化后建树（`ds-segtree-discretize`）、权值线段树（`ds-segtree-weight`）。
 - **可持久化**：单点修改单点/区间查询（`ds-persistent-segtree-3919`、`ds-persistent-segtree-template`）、主席树求区间第 $k$ 小（`ds-persistent-segtree-kth`）。这一组同时挂在「可持久化总纲」下。
 - **与树结构结合**：树链剖分 + 线段树（`ds-hld-segtree`），处理树上路径与子树的区间操作。
+- **扫描线与覆盖计数**：区间覆盖计数（`ds-segtree-cover-count`）与矩形面积并（`ds-scanline-area`）。
 
 ## 核心公式 / 状态定义与转移方程
 

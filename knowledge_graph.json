@@ -345,6 +345,12 @@
         "图论|连通分量|点双连通分量": {
             "description": "无向图中极大的点双连通子图（v-DCC），删去任意一个点都不会破坏分量内的连通性；割点同时属于多个 v-DCC。点双缩点后得到圆方树，可把无向图上的路径与必经点问题转化为树上问题。"
         },
+        "基础算法|优化技巧|位运算技巧": {
+            "description": "用二进制位与位掩码批量处理集合、邻接关系和连通性判定的技巧，包括子集枚举、位掩码 BFS 与状压预处理。"
+        },
+        "基础算法|优化技巧|常数优化": {
+            "description": "不改变渐进复杂度、但能显著降低常数或省去重复清空的实现技巧，例如用时间戳代替 memset、滚动数组与输入输出优化。"
+        },
         "基础算法|搜索|DFS": {
             "description": "深度优先搜索（DFS）是最基础的搜索算法，沿着一条路径深入直到无法继续再回溯。常用于排列生成、组合生成、回溯等问题，是图论搜索和动态规划状态转移的基础。"
         },
@@ -1948,7 +1954,9 @@
             "prerequisites": [
                 "hub-ds"
             ],
-            "related": []
+            "related": [
+                "ds-heap-leftist"
+            ]
         },
         "ds-hash-table": {
             "prerequisites": [
@@ -3183,6 +3191,66 @@
                 "hub-str"
             ],
             "related": []
+        },
+        "opt-bitmask-connectivity": {
+            "prerequisites": [
+                "hub-basic",
+                "basic-tricks-overview"
+            ],
+            "related": [
+                "opt-subset-enumeration"
+            ],
+            "parent": "basic-tricks-overview"
+        },
+        "opt-subset-enumeration": {
+            "prerequisites": [
+                "hub-basic",
+                "basic-tricks-overview"
+            ],
+            "related": [
+                "opt-bitmask-connectivity"
+            ],
+            "parent": "basic-tricks-overview"
+        },
+        "opt-timestamp": {
+            "prerequisites": [
+                "hub-basic",
+                "basic-tricks-overview"
+            ],
+            "related": [],
+            "parent": "basic-tricks-overview"
+        },
+        "ds-segtree-cover-count": {
+            "prerequisites": [
+                "hub-ds",
+                "hub-ds-segtree",
+                "ds-segtree-basic"
+            ],
+            "related": [
+                "ds-scanline-area"
+            ],
+            "parent": "hub-ds-segtree"
+        },
+        "ds-scanline-area": {
+            "prerequisites": [
+                "hub-ds",
+                "hub-ds-segtree",
+                "ds-segtree-basic",
+                "ds-segtree-cover-count"
+            ],
+            "related": [
+                "ds-segtree-cover-count"
+            ],
+            "parent": "hub-ds-segtree"
+        },
+        "ds-heap-leftist": {
+            "prerequisites": [
+                "hub-ds",
+                "ds-heap"
+            ],
+            "related": [
+                "ds-heap"
+            ]
         }
     }
 }

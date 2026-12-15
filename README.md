@@ -482,3 +482,9 @@ knowledge_graph.json ─┘            ├─► problems_data.js PROBLEMS_DATA
   - 12 条 base 专栏 `col-<id>`（6 知识点 + 6 题目），`author_name=world-needs-sunday`；
   - 正文与静态 Markdown 逐字一致；知识点 `parent_key` 分别挂 `col-basic-tricks-overview` / `col-hub-ds-segtree`，`col-ds-heap-leftist` 与题目无 parent；
   - 可重复执行：key 不存在走 insert，已存在则读取 `updated_at` 走 update + `expected_updated_at`。
+
+## 备注（2026-12-15 · 1104 后台上传已执行并核对）
+
+- 用户再次确认「此次为后台上传，重新执行上传」后，已用 `postgres.ajgixlgytxhrsmhnzsmg` 直连池执行 12 个 DO 块，全部提交成功。
+- 核对结果：`published_columns` 返回 12 条，`author_name=world-needs-sunday`、`status=published`、`locked=true`；6 知识点 `kind=knowledge`（`difficulty=null`），6 题目 `kind=problem`（难度分别为 `普及+/提高−` / `提高` / `暂未评定` / `普及+/提高−` / `普及+/提高−` / `提高+/省选−`）；`parent_key`、标签、正文均与静态 Markdown 逐字一致。
+- 同步：`updated_at` 为 `2026-12-15T08:51:49Z`，晚于静态构建时间；前端对 `col-*` 走增量同步，静态与数据库内容一致。
